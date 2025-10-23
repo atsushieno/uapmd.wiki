@@ -4,6 +4,10 @@ Welcome to the uapmd wiki!
 
 Here are some screenshots (newest first):
 
+### Plugin Parameters exposed as MIDI-CI AllCtrlList by uapmd, received by [midicci](https://github.com/atsushieno/midicci) UMP keyboard
+
+<img alt="image" src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
+
 ### LV2, CLAP, and VST3 all hosting together on Linux
 
 <img alt="image" src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
