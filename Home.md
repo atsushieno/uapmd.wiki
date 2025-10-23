@@ -6,19 +6,19 @@ Here are some screenshots (newest first):
 
 ### LV2, CLAP, and VST3 all hosting together on Linux
 
-<img width="1908" height="1284" alt="image" src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
+<img alt="image" src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
 
 ### [kmdsp (wasm)](https://atsushieno.github.io/kmdsp/) playing uapmd-service hosting [OB-X-AE](https://github.com/atsushieno/ob-x-ae)
-<img width="1561" height="992" alt="image" src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
+<img alt="image" src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
 
 ### LV2 on remidy-plugin-host
-<img width="1344" height="875" alt="image" src="https://github.com/user-attachments/assets/fb317c41-e63b-497a-aaaa-d9a74398273c" />
+<img alt="image" src="https://github.com/user-attachments/assets/fb317c41-e63b-497a-aaaa-d9a74398273c" />
 
 ### AU on remidy-plugin-host
-<img width="1274" height="912" alt="image" src="https://github.com/user-attachments/assets/a05ebc85-41e1-49ce-ab0b-f0dcec710a44" />
+<img alt="image" src="https://github.com/user-attachments/assets/a05ebc85-41e1-49ce-ab0b-f0dcec710a44" />
 
 ### VST3 on remidy-plugin-host
-<img width="1081" height="858" alt="image" src="https://github.com/user-attachments/assets/62fc065a-2674-47ce-b13a-79bd8222c576" />
+<img alt="image" src="https://github.com/user-attachments/assets/62fc065a-2674-47ce-b13a-79bd8222c576" />
 
 ### CLAP on remidy-plugin-host
-<img width="1020" height="890" alt="image" src="https://github.com/user-attachments/assets/b1cd9245-c827-4ca5-bc30-896a7d47ff1c" />
+<img alt="image" src="https://github.com/user-attachments/assets/b1cd9245-c827-4ca5-bc30-896a7d47ff1c" />
