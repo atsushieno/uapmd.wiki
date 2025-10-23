@@ -4,6 +4,10 @@ Welcome to the uapmd wiki!
 
 Here are some screenshots (newest first):
 
+### LV2, CLAP, and VST3 all hosting together on Linux
+
+<img width="1908" height="1284" alt="image" src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
+
 ### [kmdsp (wasm)](https://atsushieno.github.io/kmdsp/) playing uapmd-service hosting [OB-X-AE](https://github.com/atsushieno/ob-x-ae)
 <img width="1561" height="992" alt="image" src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
 
