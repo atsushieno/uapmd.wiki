@@ -4,7 +4,11 @@ Welcome to the uapmd wiki!
 
 Here are some screenshots (newest first):
 
-### Plugin Parameters exposed as [MIDI-CI AllCtrlList property](https://midi.org/midi-ci-property-exchange-controller-resources) by uapmd-service, received by [midicci](https://github.com/atsushieno/midicci) UMP keyboard
+### Dexed AU exposing AllCtrlList (parameters) and ProgramList (factory presets) shown on [midicci](https://github.com/atsushieno/midicci) UMP keyboard
+
+<img alt="image" src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
+
+### Plugin Parameters exposed as [MIDI-CI AllCtrlList property](https://midi.org/midi-ci-property-exchange-controller-resources) by uapmd-service, received by midicci-keyboard
 
 <img alt="image" src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
 
