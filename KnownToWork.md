@@ -11,3 +11,4 @@ Here are some "known to work by this project" plugin and features on *some* plat
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎 | ✅ | ✅ |  ✅ | |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | uapmd-service UI freezes after showing plugin UI on macOS |
+| [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | UI freezes after showing plugin UI on macOS |
