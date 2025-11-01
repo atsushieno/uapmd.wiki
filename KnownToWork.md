@@ -7,7 +7,7 @@ Here are some "known to work by this project" plugin and features on *some* plat
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ | parameter catalog updates not supported by remidy |
 | [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎🐧 | ✅ | ✅ | N/A | |
-| [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎 | ✅ | ✅ | N/A | |
+| [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎 | ✅ | ✅ | N/A | LV2 crashes |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎 | ✅ | ✅ |  ✅ | |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | uapmd-service UI freezes after showing plugin UI on macOS |
