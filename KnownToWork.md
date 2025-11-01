@@ -8,3 +8,4 @@ Here are some "known to work by this project" plugin and features on *some* plat
 | [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎 | ✅ | ✅ | N/A | |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎 | ✅ | ✅ |  ✅ | |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | |
