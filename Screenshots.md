@@ -1,5 +1,3 @@
-Welcome to the uapmd wiki!
-
 ## Screenshots
 
 Here are some screenshots (newest first):
