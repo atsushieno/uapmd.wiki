@@ -1,5 +1,7 @@
 Here are some "known to work by this project" plugin and features on *some* platforms.
 
+NOTE: we are very much aware of that those unlisted plugins are very often not working. **We do not need your reports to add non-working stuff (maybe even working stuff)**. They are listed for those who wants to try out uapmd without hard attempts.
+
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
 | [Dexed](https://github.com/asb2m10/dexed) | AU,VST3 | 🍎 | ✅ | ✅ | ✅ | |
