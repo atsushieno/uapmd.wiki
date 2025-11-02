@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
+
+<img alt="image" src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
+
 ### Dexed AU exposing AllCtrlList (parameters) and ProgramList (factory presets) shown on [midicci](https://github.com/atsushieno/midicci) UMP keyboard
 
 <img alt="image" src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
