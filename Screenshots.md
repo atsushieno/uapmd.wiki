@@ -2,6 +2,15 @@
 
 Here are some screenshots (newest first):
 
+### Transport Control
+
+All VST3/AU/LV2/CLAP supports transport control i.e. reporting plugins about current playback location etc.
+
+
+https://github.com/user-attachments/assets/3e368441-6ca4-4f90-b4f1-4f93ccfeb0f7
+
+
+
 ### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
 
 <img alt="image" src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
