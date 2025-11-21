@@ -22,4 +22,4 @@ NOTE: we are very much aware of that those unlisted plugins are very often not w
 |-|-|-|-|
 | #TCompressor etc. from Tracktion | AU | 🍎 | crashes at `AudioUnitRender()` |
 | Absynth 5 | AU | 🍎 | fails to instantiate (no crash) |
-| Kontakt(6/7/8) | AU | 🍎 | VST3 versions work. Other NI plugins in general work. |
+| Kontakt(6/7/8) | AU | 🍎 | fails to show UI (without it it almost does not make sense). VST3 versions work. Other NI plugins in general work. |
