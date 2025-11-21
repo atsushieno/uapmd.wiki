@@ -8,7 +8,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | [Dexed](https://github.com/asb2m10/dexed) | CLAP | 🐧 | ✅ | ✅ | N/A | |
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ | parameter catalog updates not supported by remidy |
-| [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎🐧 | ✅ | ✅ | N/A | |
+| [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎🐧 | ✅ | ✅ | N/A | After the first version, Vital is not open source anymore |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎 | ✅ | ✅ | N/A | LV2 crashes |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎 | ✅ | ✅ |  ✅ | |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | |
