@@ -20,8 +20,8 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 
 UAPMD is still under heavy development and those unlisted plugins are also often not working. We welcome information on plugins that fails to instantiate or fails to show GUI. Other "feature X and Y not working" report are not much yet - there are many missing features.
 
-| plugin | format | platform | Notes |
-|-|-|-|-|
-| #TCompressor etc. from Tracktion | AU | 🍎 | crashes at `AudioUnitRender()` |
-| Absynth 5 | AU | 🍎 | fails to instantiate (no crash) |
-| Kontakt(6/7/8) | AU | 🍎 | fails to show UI (without it it almost does not make sense). VST3 versions work. Other NI plugins in general work. |
+| plugin | format | platform | What | Notes |
+|-|-|-|-|-|
+| #TCompressor etc. from Tracktion | AU | 🍎 | instantiation | crashes at `AudioUnitRender()` |
+| Absynth 5 | AU | 🍎 | instantiation | no crash |
+| Kontakt(6/7/8) | AU | 🍎 | UI | without UI it almost does not make sense. / VST3 versions work. / Other NI plugins in general work. |
