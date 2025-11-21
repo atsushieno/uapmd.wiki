@@ -1,6 +1,6 @@
 Here are some "known to work by this project" plugin and features on *some* platforms.
 
-NOTE: we are very much aware of that those unlisted plugins are very often not working. **We do not need your reports to add non-working stuff (maybe even working stuff)**. They are listed for those who wants to try out uapmd without hard attempts.
+NOTE: They are listed for those who wants to try out uapmd without hard attempts. **We do not need your reports to add non-working stuff (maybe even working stuff)**. In particular, the list is for OSS plugins that everyone has access.
 
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
@@ -17,6 +17,8 @@ NOTE: we are very much aware of that those unlisted plugins are very often not w
 
 
 ## KnownToNotWork
+
+UAPMD is still under heavy development and those unlisted plugins are also often not working. We welcome information on plugins that fails to instantiate or fails to show GUI. Other "feature X and Y not working" report are not much yet - there are many missing features.
 
 | plugin | format | platform | Notes |
 |-|-|-|-|
