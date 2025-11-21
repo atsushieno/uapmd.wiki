@@ -14,3 +14,12 @@ NOTE: we are very much aware of that those unlisted plugins are very often not w
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
+
+
+## KnownToNotWork
+
+| plugin | format | platform | Notes |
+|-|-|-|-|
+| #TCompressor etc. from Tracktion | AU | 🍎 | crashes at `AudioUnitRender()` |
+| Absynth 5 | AU | 🍎 | fails to instantiate (no crash) |
+| Kontakt(6/7/8) | AU | 🍎 | VST3 versions work. Other NI plugins in general work. |
