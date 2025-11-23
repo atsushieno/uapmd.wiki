@@ -2,42 +2,42 @@
 
 Here are some screenshots (newest first):
 
+### parameter control slider with enum combobox
+<img src="https://github.com/user-attachments/assets/fd60d406-ee65-41ea-97a7-a3bb8970de07" />
+
 ### Transport Control
 
 All VST3/AU/LV2/CLAP supports transport control i.e. reporting plugins about current playback location etc.
 
-
 https://github.com/user-attachments/assets/3e368441-6ca4-4f90-b4f1-4f93ccfeb0f7
-
-
 
 ### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
 
-<img alt="image" src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
+<img src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
 
 ### Dexed AU exposing AllCtrlList (parameters) and ProgramList (factory presets) shown on [midicci](https://github.com/atsushieno/midicci) UMP keyboard
 
-<img alt="image" src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
+<img src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
 
 ### Plugin Parameters exposed as [MIDI-CI AllCtrlList property](https://midi.org/midi-ci-property-exchange-controller-resources) by uapmd-service, received by midicci-keyboard
 
-<img alt="image" src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
+<img src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
 
 ### LV2, CLAP, and VST3 all hosting together on Linux
 
-<img alt="image" src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
+<img src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
 
 ### [kmdsp (wasm)](https://atsushieno.github.io/kmdsp/) playing uapmd-service hosting [OB-X-AE](https://github.com/atsushieno/ob-x-ae)
-<img alt="image" src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
+<img src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
 
 ### LV2 on remidy-plugin-host
-<img alt="image" src="https://github.com/user-attachments/assets/fb317c41-e63b-497a-aaaa-d9a74398273c" />
+<img src="https://github.com/user-attachments/assets/fb317c41-e63b-497a-aaaa-d9a74398273c" />
 
 ### AU on remidy-plugin-host
-<img alt="image" src="https://github.com/user-attachments/assets/a05ebc85-41e1-49ce-ab0b-f0dcec710a44" />
+<img src="https://github.com/user-attachments/assets/a05ebc85-41e1-49ce-ab0b-f0dcec710a44" />
 
 ### VST3 on remidy-plugin-host
-<img alt="image" src="https://github.com/user-attachments/assets/62fc065a-2674-47ce-b13a-79bd8222c576" />
+<img src="https://github.com/user-attachments/assets/62fc065a-2674-47ce-b13a-79bd8222c576" />
 
 ### CLAP on remidy-plugin-host
-<img alt="image" src="https://github.com/user-attachments/assets/b1cd9245-c827-4ca5-bc30-896a7d47ff1c" />
+<img src="https://github.com/user-attachments/assets/b1cd9245-c827-4ca5-bc30-896a7d47ff1c" />
