@@ -5,7 +5,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
 | [Dexed](https://github.com/asb2m10/dexed) | AU,VST3 | 🍎 | ✅ | ✅ | ✅ | |
-| [Dexed](https://github.com/asb2m10/dexed) | CLAP | 🐧 | ✅ | ✅ | N/A | clap_juce_extension does not support presets |
+| [Dexed](https://github.com/asb2m10/dexed) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | clap_juce_extension does not support presets |
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ | parameter catalog updates not supported by remidy |
 | [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎🐧 | ✅ | ✅ | N/A | After the first version, Vital is not open source anymore |
