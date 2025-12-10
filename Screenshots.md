@@ -2,6 +2,12 @@
 
 Here are some screenshots (newest first):
 
+### Plugin states saved and loaded using MIDI-CI State (`fullState`)
+
+CLAP Six-Sines saves and loads plugin states using MIDI-CI State.
+
+https://github.com/user-attachments/assets/5ea17b80-0393-4c17-86f8-ec4002306187
+
 ### parameter control slider with enum combobox
 <img src="https://github.com/user-attachments/assets/fd60d406-ee65-41ea-97a7-a3bb8970de07" />
 
