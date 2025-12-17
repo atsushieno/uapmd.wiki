@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+### The new `uapmd-app` handles audio inputs, file playback, and linear audio graphs
+
+<img src="https://github.com/user-attachments/assets/a05d6597-6ee6-4dcc-b4c4-5c52a7c2ce08" />
+
 ### Plugin states saved and loaded using MIDI-CI State (`fullState`)
 
 CLAP Six-Sines saves and loads plugin states using MIDI-CI State.
