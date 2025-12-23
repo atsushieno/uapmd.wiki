@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+### Playing Serum -> OTT -> OTT over MIDI player (kmdsp) - (one synth challenge kind of)
+
+<img src="https://github.com/user-attachments/assets/d274a6a0-29d0-4d01-acb1-e1474041c303" />
+
 ### The new `uapmd-app` handles audio inputs, file playback, and linear audio graphs
 
 <img src="https://github.com/user-attachments/assets/a05d6597-6ee6-4dcc-b4c4-5c52a7c2ce08" />
