@@ -22,7 +22,7 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
-| #TCompressor etc. from Tracktion | AU | 🍎 | instantiation | crashes at `AudioUnitRender()` |
 | Absynth 5 | AU | 🍎 | instantiation | no crash |
-| Kontakt(6/7/8) | AU | 🍎 | UI | without UI it almost does not make sense. / VST3 versions work. / Other NI plugins in general work. |
 | HISE | AU | 🍎 | UI | looks like its JUCE setOpaque() crashes |
+| KORG M1 | VST3 | 🍎 | instantiation | AU version works / #13 |
+| Vienna Ensemble | VST3 | 🍎 | instantiation | AU version works / #13 |
