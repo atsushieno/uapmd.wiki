@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+### Release v0.1 state of union
+
+<img src="https://github.com/user-attachments/assets/2340bd62-9be0-408b-9c93-a8daeb46b864" />
+
 ### Playing Serum -> OTT -> OTT over MIDI player (kmdsp) - (one synth challenge kind of)
 
 <img src="https://github.com/user-attachments/assets/d274a6a0-29d0-4d01-acb1-e1474041c303" />
