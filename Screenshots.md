@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+### CtrlMapList (enumeration) on MIDI 2.0 keyboard (new midicci-app)
+
+<img src="https://github.com/user-attachments/assets/3dbbbe4e-3a17-4083-b7bf-06c87745bf18" />
+
 ### Release v0.1 state of union
 
 <img src="https://github.com/user-attachments/assets/2340bd62-9be0-408b-9c93-a8daeb46b864" />
