@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+## Wxperimental scripting interface
+
+https://github.com/user-attachments/assets/6c07a895-5df1-44c7-8382-c2e0d116a94f
+
 ### CtrlMapList (enumeration) on MIDI 2.0 keyboard (new midicci-app)
 
 <img src="https://github.com/user-attachments/assets/3dbbbe4e-3a17-4083-b7bf-06c87745bf18" />
