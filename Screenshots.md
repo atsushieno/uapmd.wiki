@@ -2,7 +2,7 @@
 
 Here are some screenshots (newest first):
 
-## Wxperimental scripting interface
+## Experimental scripting interface
 
 https://github.com/user-attachments/assets/6c07a895-5df1-44c7-8382-c2e0d116a94f
 
