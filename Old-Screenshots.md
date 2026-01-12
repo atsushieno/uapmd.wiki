@@ -1,0 +1,18 @@
+### LV2, CLAP, and VST3 all hosting together on Linux
+
+<img src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
+
+### [kmdsp (wasm)](https://atsushieno.github.io/kmdsp/) playing uapmd-service hosting [OB-X-AE](https://github.com/atsushieno/ob-x-ae)
+<img src="https://github.com/user-attachments/assets/2d729e15-afc3-48cb-8683-a69001356ede" />
+
+### LV2 on remidy-plugin-host
+<img src="https://github.com/user-attachments/assets/fb317c41-e63b-497a-aaaa-d9a74398273c" />
+
+### AU on remidy-plugin-host
+<img src="https://github.com/user-attachments/assets/a05ebc85-41e1-49ce-ab0b-f0dcec710a44" />
+
+### VST3 on remidy-plugin-host
+<img src="https://github.com/user-attachments/assets/62fc065a-2674-47ce-b13a-79bd8222c576" />
+
+### CLAP on remidy-plugin-host
+<img src="https://github.com/user-attachments/assets/b1cd9245-c827-4ca5-bc30-896a7d47ff1c" />
