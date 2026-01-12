@@ -1,12 +1,12 @@
 ## Screenshots
 
-Here are some screenshots (newest first):
+Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
-## Experimental sequencer (audio clips so far), also refresh AUv3 support
+### Experimental sequencer (audio clips so far), also refresh AUv3 support
 
 <img src="https://github.com/user-attachments/assets/162b3a64-aafa-495a-8de3-ce419f970a56" />
 
-## Experimental scripting interface
+### Experimental scripting interface
 
 https://github.com/user-attachments/assets/6c07a895-5df1-44c7-8382-c2e0d116a94f
 
@@ -40,17 +40,3 @@ https://github.com/user-attachments/assets/5ea17b80-0393-4c17-86f8-ec4002306187
 All VST3/AU/LV2/CLAP supports transport control i.e. reporting plugins about current playback location etc.
 
 https://github.com/user-attachments/assets/3e368441-6ca4-4f90-b4f1-4f93ccfeb0f7
-
-### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
-
-<img src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
-
-### Dexed AU exposing AllCtrlList (parameters) and ProgramList (factory presets) shown on [midicci](https://github.com/atsushieno/midicci) UMP keyboard
-
-<img src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
-
-### Plugin Parameters exposed as [MIDI-CI AllCtrlList property](https://midi.org/midi-ci-property-exchange-controller-resources) by uapmd-service, received by midicci-keyboard
-
-<img src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
-
-For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
