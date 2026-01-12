@@ -1,3 +1,19 @@
+For newer screenshots, see https://github.com/atsushieno/uapmd/wiki/Screenshots
+
+### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
+
+<img src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
+
+### Dexed AU exposing AllCtrlList (parameters) and ProgramList (factory presets) shown on [midicci](https://github.com/atsushieno/midicci) UMP keyboard
+
+<img src="https://github.com/user-attachments/assets/d6df0704-c800-42de-8b51-71bd5d67ff59" />
+
+### Plugin Parameters exposed as [MIDI-CI AllCtrlList property](https://midi.org/midi-ci-property-exchange-controller-resources) by uapmd-service, received by midicci-keyboard
+
+<img src="https://github.com/user-attachments/assets/cf3655f7-a9b4-41df-9b55-08e6496024e0" />
+
+For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
+
 ### LV2, CLAP, and VST3 all hosting together on Linux
 
 <img src="https://github.com/user-attachments/assets/8aedbb27-6f2d-40e8-8f93-3ade50bd3ba7" />
