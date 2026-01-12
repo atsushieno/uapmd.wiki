@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first):
 
+## Experimental sequencer (audio clips so far), also refresh AUv3 support
+
+<img src="https://github.com/user-attachments/assets/162b3a64-aafa-495a-8de3-ce419f970a56" />
+
 ## Experimental scripting interface
 
 https://github.com/user-attachments/assets/6c07a895-5df1-44c7-8382-c2e0d116a94f
