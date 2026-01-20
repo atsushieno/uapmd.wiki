@@ -2,6 +2,12 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Dynamic parameter list metadata updates (VST3, AUv3, CLAP)
+
+Tested with Mela (AUv3) and BYOD (VST3, CLAP)
+
+<img src="https://github.com/user-attachments/assets/720ea958-e76b-437c-9e5c-41dc0cf8cadb" />
+
 ### Experimental sequencer (audio clips so far), also refresh AUv3 support
 
 <img src="https://github.com/user-attachments/assets/162b3a64-aafa-495a-8de3-ce419f970a56" />
