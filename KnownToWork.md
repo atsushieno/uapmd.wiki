@@ -34,7 +34,7 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
 | Absynth 5 | AU | 🍎 | instantiation | no crash |
-| Kontakt | AU | 🍎 | UI |  |
+| Kontakt 6/7/8 | AU | 🍎 | UI |  |
 | KORG M1 | VST3 | 🍎 | instantiation | AU version works / [#13](https://github.com/atsushieno/uapmd/issues/13) |
 | Vienna Ensemble | VST3 | 🍎 | instantiation | AU version works / [#13](https://github.com/atsushieno/uapmd/issues/13) |
 | yoshimi | LV2 | 🐧 | UI | |
