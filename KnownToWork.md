@@ -5,16 +5,26 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
 | [Dexed](https://github.com/asb2m10/dexed) | AU,VST3 | 🍎 | ✅ | ✅ | ✅ | |
-| [Dexed](https://github.com/asb2m10/dexed) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | clap_juce_extension does not support presets |
+| [Dexed](https://github.com/asb2m10/dexed) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | their clap_juce_extensions does not support presets |
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ | parameter catalog updates not supported by remidy |
-| [Vital (old)](https://github.com/mtytel/vital) | AU | 🍎🐧 | ✅ | ✅ | N/A | After the first version, Vital is not open source anymore |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ |  |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎🐧 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
+| [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | presets can be tested only with some source tweaks |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,~VST3~ | 🍎🐧 | ✅ | ✅ | N/A | https://github.com/atsushieno/uapmd/issues/18 |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
 
+## Commercial plugins that are tested often
+
+| plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
+|-|-|-|-|-|-|-|
+| Vital | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
+| Serum 2, Serum 2 FX | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
+| Collective | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
+| FM8 | AU,VST3 | 🍎 | ✅ | ✅ | N/A | when we test Native Instruments |
+| Mela, Mela FX | 🍎 | ✅ | ✅ | ✅ | the primary plugin when we test AUv3 |
+| OTT | AU,VST3 | 🍎 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
 
 ## KnownToNotWork
 
