@@ -10,7 +10,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ |  |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎🐧 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
-| [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | presets can be tested only with some source tweaks |
+| [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,~VST3~ | 🍎🐧 | ✅ | ✅ | N/A | https://github.com/atsushieno/uapmd/issues/18 |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
