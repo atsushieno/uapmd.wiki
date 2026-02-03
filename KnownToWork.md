@@ -11,7 +11,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU | 🍎🐧 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
 | [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
-| [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,~VST3~ | 🍎🐧 | ✅ | ✅ | N/A | https://github.com/atsushieno/uapmd/issues/18 |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
 
@@ -35,6 +35,4 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 |-|-|-|-|-|
 | Absynth 5 | AU | 🍎 | instantiation | no crash |
 | Kontakt 6/7/8 | AU | 🍎 | UI |  |
-| KORG M1 | VST3 | 🍎 | instantiation | AU version works / [#13](https://github.com/atsushieno/uapmd/issues/13) |
-| Vienna Ensemble | VST3 | 🍎 | instantiation | AU version works / [#13](https://github.com/atsushieno/uapmd/issues/13) |
 | yoshimi | LV2 | 🐧 | UI | |
