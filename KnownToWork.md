@@ -6,7 +6,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 |-|-|-|-|-|-|-|
 | [Dexed](https://github.com/asb2m10/dexed) | AU,VST3,CLAP | 🍎 | ✅ | ✅ | (✅) | their clap_juce_extensions does not support presets |
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
-| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ |  |
+| [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU | 🍎 | ✅ | ✅ | ✅ | useful for testing dynamic parameter list |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
 | [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
