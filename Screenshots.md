@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Experimental Android build (without plugin support)
+
+<img src="https://github.com/user-attachments/assets/c142adab-b0af-4f8d-a023-0fae655b78e9" />
+
 ### The new WIP multi-track sequencer interface
 
 <img src="https://github.com/user-attachments/assets/a1f8b4ad-81a8-4b29-95ff-048c38d88858" />
