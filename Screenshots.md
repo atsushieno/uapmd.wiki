@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### The new WIP multi-track sequencer interface
+
+<img src="https://github.com/user-attachments/assets/a1f8b4ad-81a8-4b29-95ff-048c38d88858" />
+
 ### Dynamic parameter list metadata updates (VST3, AUv3, CLAP)
 
 Tested with Mela (AUv3) and BYOD (VST3, CLAP)
