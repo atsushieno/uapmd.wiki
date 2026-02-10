@@ -10,6 +10,8 @@ Here are some screenshots (newest first). For older screenshots, see https://git
 
 [uapmd-midi-clips.webm](https://github.com/user-attachments/assets/8e6120d7-b589-447c-ae86-46f37df719ea)
 
+GitHub has gone quite unreliable to host images, so if it doesn't load go to https://imgur.com/a/ozjAtKI
+
 ### Experimental Android build (without plugin support)
 
 <img src="https://github.com/user-attachments/assets/c142adab-b0af-4f8d-a023-0fae655b78e9" />
