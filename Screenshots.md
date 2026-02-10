@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Save/Load Sequencer Project File which contains SMF2CLIP and plugin state binaries (MIDI-CI transferrables)
+
+<img src="https://github.com/user-attachments/assets/58e0afc0-14a8-44dd-8397-fe26d6fb2803" />
+
 ### MIDI clips (still super glitchy playback as things are totally linear and without time bound processing)
 
 [uapmd-midi-clips.webm](https://github.com/user-attachments/assets/8e6120d7-b589-447c-ae86-46f37df719ea)
