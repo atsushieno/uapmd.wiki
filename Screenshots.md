@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### The latest theme color with toggle to light mode (except for timeline)
+
+<img src="https://github.com/user-attachments/assets/14ce6e07-781c-4fbd-8bb5-0414ff45180c" />
+
 ### Save/Load Sequencer Project File which contains SMF2CLIP and plugin state binaries (MIDI-CI transferrables)
 
 <img src="https://github.com/user-attachments/assets/58e0afc0-14a8-44dd-8397-fe26d6fb2803" />
