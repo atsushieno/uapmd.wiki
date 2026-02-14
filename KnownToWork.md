@@ -32,6 +32,4 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
-| Absynth 5 | AU | 🍎 | instantiation | no crash |
-| Kontakt 6/7/8 | AU | 🍎 | UI |  |
 | yoshimi | LV2 | 🐧 | UI | |
