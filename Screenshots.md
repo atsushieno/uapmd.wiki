@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### uapmd-android enumerating AAP plugins (not yet to actually "use" it)
+
+<img src="https://github.com/user-attachments/assets/13a29edc-315c-494c-83a9-e65036da4a88" />
+
 ### UAPMD Emscripten build: can play audio tracks (without any plugins)
 
 <img src="https://github.com/user-attachments/assets/a843d32c-4200-4e87-aada-da1f349e2f03" />
