@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### UAPMD Emscripten build: can play audio tracks (without any plugins)
+
+<img src="https://github.com/user-attachments/assets/a843d32c-4200-4e87-aada-da1f349e2f03" />
+
 ### The latest theme color with toggle to light mode (except for timeline)
 
 <img src="https://github.com/user-attachments/assets/14ce6e07-781c-4fbd-8bb5-0414ff45180c" />
