@@ -1,5 +1,28 @@
 For newer screenshots, see https://github.com/atsushieno/uapmd/wiki/Screenshots
 
+### Playing Serum -> OTT -> OTT over MIDI player (kmdsp) - (one synth challenge kind of)
+
+<img src="https://github.com/user-attachments/assets/d274a6a0-29d0-4d01-acb1-e1474041c303" />
+
+### The new `uapmd-app` handles audio inputs, file playback, and linear audio graphs
+
+<img src="https://github.com/user-attachments/assets/a05d6597-6ee6-4dcc-b4c4-5c52a7c2ce08" />
+
+### Plugin states saved and loaded using MIDI-CI State (`fullState`)
+
+CLAP Six-Sines saves and loads plugin states using MIDI-CI State.
+
+https://github.com/user-attachments/assets/5ea17b80-0393-4c17-86f8-ec4002306187
+
+### parameter control slider with enum combobox
+<img src="https://github.com/user-attachments/assets/fd60d406-ee65-41ea-97a7-a3bb8970de07" />
+
+### Transport Control
+
+All VST3/AU/LV2/CLAP supports transport control i.e. reporting plugins about current playback location etc.
+
+https://github.com/user-attachments/assets/3e368441-6ca4-4f90-b4f1-4f93ccfeb0f7
+
 ### Plugins that steal GL context can be loaded (e.g. Native Instruments plugins, Vaporizer2)
 
 <img src="https://github.com/user-attachments/assets/0802b2c4-f6d3-4965-89fd-3e65b5c25426" />
