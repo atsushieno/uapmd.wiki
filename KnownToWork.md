@@ -10,7 +10,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
 | [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
 | [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
-| [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
+| [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
 
@@ -18,12 +18,13 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
-| Vital | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ | N/A | good for testing OpenGL-based UI |
+| Vital | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ | N/A | good for testing OpenGL-based UI |
 | Serum 2, Serum 2 FX | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
 | Collective | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
-| FM8 | AU,VST3 | 🍎 | ✅ | ✅ | N/A | when we test Native Instruments |
+| FM8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test Native Instruments |
+| Kontakt 8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multi-out plugin |
 | Mela, Mela FX | AU | 🍎 | ✅ | ✅ | ✅ | the primary plugin when we test AUv3 |
-| OTT | AU,VST3 | 🍎 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
+| OTT | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
 | Zebralette3 | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin |
 
 ## KnownToNotWork
@@ -33,3 +34,5 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
 | yoshimi | LV2 | 🐧 | UI | |
+| Dexed | VST3 | 🪟 | Instantiation | no crash |
+| Serum 2 | VST3 | 🪟 | Instantiation | no crash |
