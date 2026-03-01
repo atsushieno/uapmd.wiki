@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Export to file (offline rendering)
+
+<img src="https://github.com/user-attachments/assets/c8f44f75-da3f-4b0e-9538-a1775ba441e7" />
+
 ### uapmd-android enumerating AAP plugins (not yet to actually "use" it)
 
 <img src="https://github.com/user-attachments/assets/13a29edc-315c-494c-83a9-e65036da4a88" />
