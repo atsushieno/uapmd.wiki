@@ -20,12 +20,12 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 |-|-|-|-|-|-|-|
 | Vital | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ | N/A | good for testing OpenGL-based UI |
 | Serum 2, Serum 2 FX | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | |
-| Collective | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
+| Collective | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | |
 | FM8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test Native Instruments |
 | Kontakt 8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multi-out plugin |
 | Mela, Mela FX | AU | 🍎 | ✅ | ✅ | ✅ | the primary plugin when we test AUv3 |
 | OTT | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
-| Zebralette3 | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin |
+| Zebralette3 | AU,CLAP,VST3 | 🍎🪟 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin |
 
 ## KnownToNotWork
 
