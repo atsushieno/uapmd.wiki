@@ -4,7 +4,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
-| [Dexed](https://github.com/asb2m10/dexed) | AU,VST3,CLAP | 🍎 | ✅ | ✅ | (✅) | their clap_juce_extensions does not support presets |
+| [Dexed](https://github.com/asb2m10/dexed) | AU,VST3,CLAP | 🍎🪟 | ✅ | ✅ | (✅) | their clap_juce_extensions does not support presets |
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | ✅ | useful for testing dynamic parameter list |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
@@ -19,7 +19,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | plugin | format | platform | UMP | AllCtrlList | ProgramList | Notes |
 |-|-|-|-|-|-|-|
 | Vital | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ | N/A | good for testing OpenGL-based UI |
-| Serum 2, Serum 2 FX | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
+| Serum 2, Serum 2 FX | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | |
 | Collective | AU,VST3 | 🍎 | ✅ | ✅ | N/A | |
 | FM8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test Native Instruments |
 | Kontakt 8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multi-out plugin |
@@ -34,5 +34,3 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
 | yoshimi | LV2 | 🐧 | UI | |
-| Dexed | VST3 | 🪟 | Instantiation | no crash |
-| Serum 2 | VST3 | 🪟 | Instantiation | no crash |
