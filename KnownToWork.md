@@ -8,8 +8,8 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | [AudiblePlanets](https://github.com/gregrecco67/AudiblePlanets) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | ✅ | |
 | [BYOD](https://github.com/Chowdhury-DSP/BYOD) | AU,CLAP,VST3 | 🍎 | ✅ | ✅ | ✅ | useful for testing dynamic parameter list |
 | [sfizz](https://github.com/sfztools/sfizz-ui) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | |
-| [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧 | ✅ | ✅ |  ✅ | |
-| [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
+| [RipplerX](https://github.com/tiagolr/ripplerx) | AU,LV2,VST3 | 🍎🐧🪟 | ✅ | ✅ |  ✅ | |
+| [Six Sines](https://github.com/baconpaul/six-sines) | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ |  (✅) | CLAP presets can be tested only with some source tweaks |
 | [Surge XT](https://github.com/surge-synthesizer/surge) | AU,CLAP,VST3 | 🍎🐧🪟 | ✅ | ✅ | N/A | |
 | [OctaSine](https://github.com/greatest-ape/OctaSine) | CLAP | 🍎🐧 | ✅ | ✅ | N/A | |
 | [Vaporizer2](https://github.com/VASTDynamics/Vaporizer2) | AU,CLAP,LV2,VST3 | 🍎🐧 | ✅ | ✅ | N/A | needs some build tweaks to bring in non-VST3 formats |
