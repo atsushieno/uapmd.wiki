@@ -33,5 +33,4 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
-| yoshimi | LV2 | 🐧 | UI | |
-| Zebralette3 | CLAP | 🐧 | UI | crashes |
+| yoshimi | LV2 | 🐧 | UI | it is likely invalid. JUCE fails too. QTractor does not even recognize. |
