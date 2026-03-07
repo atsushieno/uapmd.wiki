@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Windows CLAP, LV2, and VST3
+
+<img src="https://github.com/user-attachments/assets/4f0c2878-9417-4d0d-9346-21fafa243b96" />
+
 ### AAP integration up to instruments and effects process audio (needs not-yet-published aap-core 0.9.4)
 
 <img src="https://github.com/user-attachments/assets/b0a5fc54-f1a2-4afd-a0c0-bd8cb1560071" />
