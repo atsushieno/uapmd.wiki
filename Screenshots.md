@@ -4,7 +4,7 @@ Here are some screenshots (newest first). For older screenshots, see https://git
 
 ### AAP integration up to instruments and effects process audio (needs not-yet-published aap-core 0.9.4)
 
-<img src="https://github.com/user-attachments/assets/8654b69c-2925-4f2c-a1c6-400369ff8b9a" />
+<img src="https://github.com/user-attachments/assets/b0a5fc54-f1a2-4afd-a0c0-bd8cb1560071" />
 
 ### iOS build
 
