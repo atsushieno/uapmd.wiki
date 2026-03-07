@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### AAP integration up to instruments and effects process audio (needs not-yet-published aap-core 0.9.4)
+
+<img src="https://github.com/user-attachments/assets/8654b69c-2925-4f2c-a1c6-400369ff8b9a" />
+
 ### iOS build
 
 <img src="https://github.com/user-attachments/assets/2b8aa3ab-8567-4844-9c48-11e1e8ebeb67" />
