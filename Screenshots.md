@@ -2,6 +2,18 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### The improved plugin scanner supports remote scanning, timeouts, cancellation, and blocklisting
+
+<img src="https://github.com/user-attachments/assets/d48b908d-9f00-437b-aef3-ec75d52b756d" />
+
+### experimental Parameter editor on the PianoRoll window
+
+<img src="https://github.com/user-attachments/assets/f5cac57d-8b69-4451-9ef3-57aec1354c02" />
+
+### post-v0.3.0 experimental PianoRoll Editor
+
+<img src="https://github.com/user-attachments/assets/40e3ce4b-a8bf-4f91-bfdc-3b593e54d399" />
+
 ### Windows CLAP, LV2, and VST3
 
 <img src="https://github.com/user-attachments/assets/4f0c2878-9417-4d0d-9346-21fafa243b96" />
