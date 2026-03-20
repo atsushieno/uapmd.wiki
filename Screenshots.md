@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### UAPMD MCP server, controlled from Codex
+
+<img src="https://github.com/user-attachments/assets/4e8ed979-40d0-4d4b-ab8f-1076abac62e3" />
+
 ### The improved plugin scanner supports remote scanning, timeouts, cancellation, and blocklisting
 
 <img src="https://github.com/user-attachments/assets/d48b908d-9f00-437b-aef3-ec75d52b756d" />
