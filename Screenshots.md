@@ -2,6 +2,14 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### preliminary audio graph editor
+
+<img src="https://github.com/user-attachments/assets/999b2417-17f6-4749-9292-3adc5083786d" />
+
+### primitive audio warp editor
+
+<img src="https://github.com/user-attachments/assets/183f4e73-03e8-420f-989c-59cfc1bc793e" />
+
 ### WebCLAP integration on Emscripten build
 
 <img src="https://github.com/user-attachments/assets/616ebca4-d0cf-4b20-832b-67a1eed8df0f" />
