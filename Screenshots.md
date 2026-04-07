@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### The latest Timeline that got UI theming fixes, running on Android
+
+<img src="https://github.com/user-attachments/assets/7364cecb-95d6-444b-8c32-2726e0565704" />
+
 ### preliminary audio graph editor
 
 <img src="https://github.com/user-attachments/assets/999b2417-17f6-4749-9292-3adc5083786d" />
