@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Debug Mixer Monitor for Latency Compensation and Tail Length Calculation
+
+<img src="https://github.com/user-attachments/assets/ee0897ea-865f-4efc-b45d-0df5e3c4f0f6" />
+
 ### The latest Timeline that got UI theming fixes, running on Android
 
 <img src="https://github.com/user-attachments/assets/7364cecb-95d6-444b-8c32-2726e0565704" />
