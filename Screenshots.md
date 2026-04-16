@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Android we can use aap-juce-dexed native (JUCE) plugin UI
+
+<img src="https://github.com/user-attachments/assets/0f9a985b-bf59-494a-a7b2-054dd97e8fa4" />
+
 ### Debug Mixer Monitor for Latency Compensation and Tail Length Calculation
 
 <img src="https://github.com/user-attachments/assets/ee0897ea-865f-4efc-b45d-0df5e3c4f0f6" />
