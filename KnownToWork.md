@@ -25,7 +25,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | Kontakt 8 | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multi-out plugin |
 | Mela, Mela FX | AU | 🍎 | ✅ | ✅ | ✅ | the primary plugin when we test AUv3 |
 | OTT | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
-| Zebralette3 | AU,CLAP,VST3 | 🍎🪟 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin |
+| Zebralette3 | AU,CLAP,VST3 | 🍎🪟 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin<br />Their CLAP version has a bug that two audio port configs return id as `0`, resulting in "only left channel works" |
 
 ## KnownToNotWork
 
