@@ -26,6 +26,7 @@ NOTE: They are listed for those who wants to try out uapmd without hard attempts
 | Mela, Mela FX | AU | 🍎 | ✅ | ✅ | ✅ | the primary plugin when we test AUv3 |
 | OTT | AU,VST3 | 🍎🪟 | ✅ | ✅ | N/A | when we test multiple effect instances of the same plugin |
 | Zebralette3 | AU,CLAP,VST3 | 🍎🪟 | ✅ | ✅ | N/A | mostly for testing commercial CLAP plugin<br />Their CLAP version has a bug that two audio port configs return id as `0`, resulting in "only left channel works" |
+| Sforzando | AU,CLAP,VST3 | 🍎(🐧🪟?) | ✅ | ✅ | ✅* | only CLAP version supports presets |
 
 ## KnownToNotWork
 
@@ -34,4 +35,3 @@ UAPMD is still under heavy development and those unlisted plugins are also often
 | plugin | format | platform | What | Notes |
 |-|-|-|-|-|
 | yoshimi | LV2 | 🐧 | UI | it is likely invalid. JUCE fails too. QTractor does not even recognize. |
-| Sforzando | CLAP | 🍎(🐧🪟?) | DSP | Some older version seems to work. Most likely due to some presets issue. VST3 and AU versions work. |
