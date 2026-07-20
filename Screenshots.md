@@ -2,11 +2,15 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### The latest screenshot for the frontpage based on UAPMD v0.5.2
+
+<img src="https://github.com/user-attachments/assets/efc4766b-2f43-411c-8275-55a38419fec8" />
+
 ### The new timeline navigator (track minimap) supports zoom + scroll
 
 <img src="https://github.com/user-attachments/assets/ce82bd37-3645-4f0d-8a55-3e77204bc6f1" />
 
-### Android we can use aap-juce-dexed native (JUCE) plugin UI
+### Android: we can use aap-juce-dexed native (JUCE) plugin UI
 
 <img src="https://github.com/user-attachments/assets/0f9a985b-bf59-494a-a7b2-054dd97e8fa4" />
 
