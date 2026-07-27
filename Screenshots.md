@@ -2,6 +2,14 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### MIDI I/O device connection settings (yes, at last. uapmd was always to *provide* MIDI devices, not to connect)
+
+<img src="https://github.com/user-attachments/assets/b3459a4b-25cc-4bc7-adc3-86ccdd0c1c0e" />
+
+### Freeze tracks
+
+<img src="https://github.com/user-attachments/assets/ac21f2fb-edb4-4ccf-8b82-320a6454905b" />
+
 ### The latest screenshot for the frontpage based on UAPMD v0.5.2
 
 <img src="https://github.com/user-attachments/assets/efc4766b-2f43-411c-8275-55a38419fec8" />
