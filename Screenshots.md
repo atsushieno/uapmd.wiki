@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### ARA basic document event support
+
+https://github.com/user-attachments/assets/86ec2c69-2cb4-4a26-bd3a-e74f044a4ece
+
 ### MIDI I/O device connection settings (yes, at last. uapmd was always to *provide* MIDI devices, not to connect)
 
 <img src="https://github.com/user-attachments/assets/b3459a4b-25cc-4bc7-adc3-86ccdd0c1c0e" />
