@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### somewhat visualized audio warp points
+
+<img src="https://github.com/user-attachments/assets/c869b845-4d59-434b-a965-2fb90318f8a9" />
+
 ### ARA basic document event support
 
 https://github.com/user-attachments/assets/86ec2c69-2cb4-4a26-bd3a-e74f044a4ece
