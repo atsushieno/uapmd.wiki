@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### experimental addin foundation and manager
+
+<img src="https://github.com/user-attachments/assets/28109ed2-f35c-43a5-b39a-cd114daef4d9" />
+
 ### somewhat visualized audio warp points
 
 <img src="https://github.com/user-attachments/assets/c869b845-4d59-434b-a965-2fb90318f8a9" />
