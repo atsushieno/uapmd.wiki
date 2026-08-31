@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### experimental note extraction by basic-pitch addin
+
+<img src="https://github.com/user-attachments/assets/7cb3c4c6-d7e8-4a3d-b879-8d68408963a7" />
+
 ### experimental addin foundation and manager
 
 <img src="https://github.com/user-attachments/assets/28109ed2-f35c-43a5-b39a-cd114daef4d9" />
