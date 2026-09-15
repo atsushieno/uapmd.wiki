@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### note extraction by DrumScript (port) addin
+
+<img src="https://github.com/user-attachments/assets/5d387a81-a230-4923-9b08-36a068e68a28" />
+
 ### basic step sequencer editor
 
 <img src="https://github.com/user-attachments/assets/d6e5da08-d76a-4c6a-8794-889539852965" />
