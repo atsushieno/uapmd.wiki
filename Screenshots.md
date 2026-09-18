@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### JSFX addin on wasm (also runnable on Android and desktop)
+
+<img src="https://github.com/user-attachments/assets/5bdda41a-ae4b-44f7-97b5-9ed83ca43213" />
+
 ### note extraction by DrumScript (port) addin
 
 <img src="https://github.com/user-attachments/assets/5d387a81-a230-4923-9b08-36a068e68a28" />
