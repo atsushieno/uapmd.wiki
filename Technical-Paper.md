@@ -10,7 +10,7 @@
 | iOS plugins | AUv3 | AUv3 | - |
 | Android plugins | AAP | - | - |
 | web plugins | WebCLAP | - | - |
-| pseudo plugin formats | - | Cmajor | SFZ,JSFX |
+| pseudo plugin formats | JSFX | Cmajor | SFZ,JSFX |
 | audio graph | uapmd-graph | tracktion_graph | patchbay |
 | virtual MIDI 2.0 service | o | - | - |
 | sequencer | uapmd-engine | tracktion_engine | bring your own |
