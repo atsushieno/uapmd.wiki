@@ -7,7 +7,8 @@
 |   sample accurate events | o | - | - |
 | platforms | desktop, (iOS), Android, Web | desktop, iOS, Android | desktop |
 | desktop plugins | VST3,AUv2,AUv3,LV2,CLAP | VST3,AUv2,AUv3,LV2 | VST3,AUv2,LV2,CLAP |
-| mobile plugins | AUv3,AAP | AUv3 | - |
+| iOS plugins | AUv3 | AUv3 | - |
+| Android plugins | AAP | - | - |
 | web plugins | WebCLAP | - | - |
 | pseudo plugin formats | - | Cmajor | SFZ,JSFX |
 | audio graph | uapmd-graph | tracktion_graph | patchbay |
