@@ -2,6 +2,10 @@
 
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
+### Improved plugin list, now selectable by category, developer, and bundle
+
+<img src="https://github.com/user-attachments/assets/4021a763-a184-4dea-b2a4-e62bde368fcd" />
+
 ### JSFX addin on wasm (also runnable on Android and desktop)
 
 <img src="https://github.com/user-attachments/assets/5bdda41a-ae4b-44f7-97b5-9ed83ca43213" />
