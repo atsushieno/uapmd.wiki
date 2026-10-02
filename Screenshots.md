@@ -1,6 +1,6 @@
 ## Screenshots
 
-uapmd ARA integration now works with aap-ara sample project
+uapmd ARA integration now works with aap-ara sample project on Android
 
 <img src="https://github.com/user-attachments/assets/c2bed4a2-b17b-4939-97b5-f0040d8e7257" />
 
