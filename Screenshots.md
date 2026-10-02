@@ -1,5 +1,9 @@
 ## Screenshots
 
+uapmd ARA integration now works with aap-ara sample project
+
+<img src="https://github.com/user-attachments/assets/c2bed4a2-b17b-4939-97b5-f0040d8e7257" />
+
 Here are some screenshots (newest first). For older screenshots, see https://github.com/atsushieno/uapmd/wiki/Old-Screenshots .
 
 ### Improved plugin list, now selectable by category, developer, and bundle
