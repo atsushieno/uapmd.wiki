@@ -1,5 +1,9 @@
 ## Screenshots
 
+Native UI working with IME (at the Vaporizer2 preset search bar) - NOTE: only on Android 15 or later
+
+<img width="25%" height="25%" src="https://github.com/user-attachments/assets/8faf7353-6760-44c8-b54e-4bd0d7713543" />
+
 uapmd ARA integration now works with aap-ara sample project on Android
 
 <img src="https://github.com/user-attachments/assets/c2bed4a2-b17b-4939-97b5-f0040d8e7257" />
