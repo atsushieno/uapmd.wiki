@@ -1,6 +1,10 @@
 ## Screenshots
 
-Native UI working with IME (at the Vaporizer2 preset search bar) - NOTE: only on Android 15 or later
+Android windowing of multiple native UI now works with proper z-orders.
+
+<img src="https://github.com/user-attachments/assets/204e5d99-24fe-4523-9f01-c8ed906ce8be" />
+
+Android Native UI working with IME (at the Vaporizer2 preset search bar) - NOTE: only on Android 15 or later
 
 <img width="25%" height="25%" src="https://github.com/user-attachments/assets/8faf7353-6760-44c8-b54e-4bd0d7713543" />
 
