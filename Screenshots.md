@@ -1,5 +1,9 @@
 ## Screenshots
 
+Colored tracks (tracks got `color`, `path`, and `order` properties)
+
+<img src="https://github.com/user-attachments/assets/9c804028-34c0-480a-b86a-624a168100da" />
+
 Android windowing of multiple native UI now works with proper z-orders.
 
 <img src="https://github.com/user-attachments/assets/204e5d99-24fe-4523-9f01-c8ed906ce8be" />
