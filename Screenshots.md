@@ -1,5 +1,9 @@
 ## Screenshots
 
+Mixer panel (on Android)
+
+<img src="https://github.com/user-attachments/assets/19cc2bdd-4c46-4f0c-91ec-c1ddf9cb01aa" />
+
 Colored tracks (tracks got `color`, `path`, and `order` properties)
 
 <img src="https://github.com/user-attachments/assets/9c804028-34c0-480a-b86a-624a168100da" />
