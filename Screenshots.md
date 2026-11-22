@@ -2,7 +2,7 @@
 
 Mixer panel (on Android)
 
-<img src="https://github.com/user-attachments/assets/19cc2bdd-4c46-4f0c-91ec-c1ddf9cb01aa" />
+<img src="https://github.com/user-attachments/assets/19cc2bdd-4c46-4f0c-91ec-c1ddf9cb01aa" width="25%" height="25%" />
 
 Colored tracks (tracks got `color`, `path`, and `order` properties)
 
