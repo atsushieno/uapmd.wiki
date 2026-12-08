@@ -1,5 +1,9 @@
 ## Screenshots
 
+New metallic theme
+
+<img src="https://github.com/user-attachments/assets/1c5ab88a-6f58-4a12-96e6-4f7bb535c38b" />
+
 Mixer panel (on Android)
 
 <img src="https://github.com/user-attachments/assets/19cc2bdd-4c46-4f0c-91ec-c1ddf9cb01aa" width="25%" height="25%" />
